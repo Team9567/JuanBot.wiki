@@ -1,0 +1,1 @@
+This version of Kitt has encoder code that isn't fully developed but is almost ready.

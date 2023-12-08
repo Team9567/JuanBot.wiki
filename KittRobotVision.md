@@ -1,1 +1,3 @@
 This version of Kitt has vision features, such as being able to read apriltags using the limelight. It was created before KittRobotVision version so it doesn't include any encoders.
+
+There's a collection of compatible (16h5 formatted) apriltags as .png images [here](https://github.com/AprilRobotics/apriltag-imgs/tree/master/tag16h5).  The actual images are tiny, 8 pixels by 8 pixels, so you'll probably want to scale them up for printing.  Rescaling them to 576 x 576 pixels makes it fit nicely on a printed 8.5 x 11" sheet of paper, with the tag measuring approximately 55.25mm (going from memory).

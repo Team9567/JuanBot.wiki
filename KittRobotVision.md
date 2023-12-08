@@ -1,0 +1,1 @@
+This version of Kitt has vision features, such as being able to read apriltags using the limelight. It was created before KittRobotVision version so it doesn't include any encoders.
